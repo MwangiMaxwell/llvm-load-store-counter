@@ -1,22 +1,9 @@
 # LoadStoreCounter — LLVM Pass
 
 A small LLVM pass written for the LFX Mentorship coding challenge
-("Implementation of Tightly-Coupled Data-Flow Integrity in RISC-V").
 It iterates over every function in a module, counts memory load and
 store instructions, and prints a per-function and module-wide summary.
 
-## Why this exercise matters for DFI
-
-Tightly-Coupled Data-Flow Integrity works by tagging every memory
-access with metadata and checking that tag on every load/store to
-detect illegitimate data-flow. Before you can insert those checks, you
-need a reliable way to enumerate every load and store in a program at
-the IR level. This pass is that first building block: it walks
-`instructions(F)` for each function, classifies each instruction with
-`isa<LoadInst>` / `isa<StoreInst>`, and reports the counts. A real DFI
-instrumentation pass would extend this same traversal to insert
-metadata-check calls around each of these instructions instead of just
-counting them.
 
 ## Files
 
