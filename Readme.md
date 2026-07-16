@@ -1,4 +1,4 @@
-# LoadStoreCounter — LLVM Pass
+# LoadStoreCounter, LLVM Pass
 
 A small LLVM pass written for the LFX Mentorship coding challenge
 It iterates over every function in a module, counts memory load and
